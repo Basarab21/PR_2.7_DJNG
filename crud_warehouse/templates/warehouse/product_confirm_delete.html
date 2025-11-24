@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta charset="UTF-8"><title>Видалення</title></head>
+<body>
+    <h1>Видалення товару</h1>
+    <p>Ви впевнені, що хочете видалити товар <strong>"{{ object.name }}"</strong>?</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Так, видалити</button>
+        <a href="{% url 'products_list' %}">Скасувати</a>
+    </form>
+</body>
+</html>
